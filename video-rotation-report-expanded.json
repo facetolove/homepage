@@ -1,0 +1,68 @@
+{
+  "cardCount": 6,
+  "changed": true,
+  "before": [
+    {
+      "href": "https://www.facebook.com/share/v/1DBRycSm5P/",
+      "image": "/manus-storage/hero-worship_99754323.webp",
+      "title": "Face to You 敬拜之夜回顧"
+    },
+    {
+      "href": "https://www.youtube.com/live/baPlxVIJe2w",
+      "image": "/manus-storage/video-baPlxVIJe2w_27eeb10d.jpg",
+      "title": "你曾經在曠野裡打轉嗎？"
+    },
+    {
+      "href": "https://www.youtube.com/watch?v=cBOnyD8uANg",
+      "image": "/manus-storage/video-cBOnyD8uANg_730d3ca5.jpg",
+      "title": "敬拜，宣教使命的起點與動力"
+    },
+    {
+      "href": "https://www.youtube.com/live/cFsKam4VcUM",
+      "image": "/manus-storage/video-cFsKam4VcUM_59d1478b.jpg",
+      "title": "Worthy of it all 祂配得全所有"
+    },
+    {
+      "href": "https://www.youtube.com/watch?v=EDM7Sz02fHM",
+      "image": "/manus-storage/video-EDM7Sz02fHM_1810071e.jpg",
+      "title": "Face to Love 敬拜錄音近況與支持邀請"
+    },
+    {
+      "href": "https://www.youtube.com/watch?v=EnnTnvBM138",
+      "image": "/manus-storage/video-EnnTnvBM138_538d450e.jpg",
+      "title": "《路，The Way》微電影（中）"
+    }
+  ],
+  "after": [
+    {
+      "href": "https://www.youtube.com/live/baPlxVIJe2w",
+      "image": "/manus-storage/video-baPlxVIJe2w_27eeb10d.jpg",
+      "title": "你曾經在曠野裡打轉嗎？"
+    },
+    {
+      "href": "https://www.facebook.com/share/v/1DBRycSm5P/",
+      "image": "/manus-storage/hero-worship_99754323.webp",
+      "title": "Face to You 敬拜之夜回顧"
+    },
+    {
+      "href": "https://www.youtube.com/watch?v=EnnTnvBM138",
+      "image": "/manus-storage/video-EnnTnvBM138_538d450e.jpg",
+      "title": "《路，The Way》微電影（中）"
+    },
+    {
+      "href": "https://www.youtube.com/watch?v=mgTxKbP3LbI",
+      "image": "/manus-storage/video-mgTxKbP3LbI_7c42928e.jpg",
+      "title": "Jo's Talk｜你很寶貴"
+    },
+    {
+      "href": "https://www.youtube.com/live/6GQGtM4H_Ao",
+      "image": "/manus-storage/video-6GQGtM4H_Ao_393611e4.jpg",
+      "title": "敬拜主"
+    },
+    {
+      "href": "https://www.youtube.com/live/cFsKam4VcUM",
+      "image": "/manus-storage/video-cFsKam4VcUM_59d1478b.jpg",
+      "title": "Worthy of it all 祂配得全所有"
+    }
+  ]
+}

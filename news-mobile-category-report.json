@@ -1,0 +1,17 @@
+{
+  "viewport": "390x844",
+  "options": [
+    {
+      "value": "all",
+      "text": "全部消息"
+    },
+    {
+      "value": "uncategorized",
+      "text": "未分類"
+    }
+  ],
+  "selectedValue": "uncategorized",
+  "selectedLabel": "未分類",
+  "cardTitle": "FACE TO LOVE 五週年 CROSS ROAD",
+  "passed": true
+}
