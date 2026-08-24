@@ -1,0 +1,130 @@
+# Terminal Full Output
+# Terminal: default
+# Command: cd /home/ubuntu/face-to-love && pnpm check && pnpm test
+# PID: 748
+# Timestamp: 2026-08-18_15-29-08.926742
+# Original Length: 14373 characters
+# ----------------------------------------
+
+[32mubuntu@sandbox:~/face-to-love$ [0mcd /home/ubuntu/face-to-love && pnpm check && pnpm test
+[43m[33m[[39m[49m[43m[30mWARN[39m[49m[43m[33m][39m[49m The "pnpm" field in package.json is no longer read by pnpm. The following keys were ignored: "pnpm.patchedDependencies", "pnpm.overrides". See https://pnpm.io/settings for the new home of each setting.
+> face-to-love@1.0.0 check /home/ubuntu/face-to-love
+> tsc --noEmit
+[43m[33m[[39m[49m[43m[30mWARN[39m[49m[43m[33m][39m[49m The "pnpm" field in package.json is no longer read by pnpm. The following keys were ignored: "pnpm.patchedDependencies", "pnpm.overrides". See https://pnpm.io/settings for the new home of each setting.
+> face-to-love@1.0.0 test /home/ubuntu/face-to-love
+> vitest run
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90m/home/ubuntu/face-to-love
+[22m[90mstdout[2m | server/oauthReturnTo.test.ts
+[22m[39m[OAuth] Initialized with baseURL: https://api.manus.im
+[22m [32m✓[39m [2mserver/[22madminRoleGuards[2m.test.ts[22m[2m (2)
+[22m [32m✓[39m [2mserver/[22mauth[2m.logout.test.ts[22m[2m (1)
+[22m [32m✓[39m [2mserver/[22mcontactBookings[2m.test.ts[22m[2m (2)
+[22m [32m✓[39m [2mserver/[22mcontentSubmissions[2m.auth.test.ts[22m[2m (6)
+[22m [32m✓[39m [2mserver/[22mcontentSubmissions[2m.flow.test.ts[22m[2m (2)
+[22m [32m✓[39m [2mserver/[22mmanagedContentFallback[2m.test.ts[22m[2m (3)
+[22m [31m❯[39m [2mserver/[22mmusicTracks[2m.auth.test.ts[22m[2m (2)
+[22m   [31m❯[39m musicTracks administration[2m (2)
+[22m     [32m✓[39m rejects an ordinary member before a music draft can be read or changed
+     [31m×[39m keeps published backend songs optional and preserves the verified seven-song fallback
+ [32m✓[39m [2mserver/[22moauthReturnTo[2m.test.ts[22m[2m (2)
+[22m [32m✓[39m [2mserver/[22mpageSectionSync[2m.test.ts[22m[2m (2)
+[22m [31m❯[39m [2mserver/[22mpublicAccessReadability[2m.test.ts[22m[2m (14)
+[22m   [31m❯[39m Face to Love public access and readability[2m (14)
+[22m     [32m✓[39m keeps a discoverable admin entry in both desktop and mobile navigation
+     [32m✓[39m preserves the mobile high-readability safeguards
+     [32m✓[39m keeps the core mission and editor-facing public-page mapping
+     [32m✓[39m keeps the draft preview and explicit publish confirmation safeguards
+     [31m×[39m preserves the sacred monochrome layers and motion-safe public presentation
+     [32m✓[39m keeps the sacred fade rhythm and accessible Booking feedback
+     [32m✓[39m preserves narrative layers and motion-safe hover details
+     [32m✓[39m keeps the real-source story archive without duplicating it on the homepage
+     [32m✓[39m integrates the pastor-confirmed hero, ministry, and team materials
+     [32m✓[39m keeps four independent ministry timelines, video previews, and cited news feature
+     [32m✓[39m keeps seven verified songs with accessible three-platform listening links
+     [32m✓[39m keeps complete centred team portraits and touch-first video preview
+     [32m✓[39m keeps the Cross Road news card and night-only idle meteor safeguards
+     [32m✓[39m keeps pastor-revision media inside the existing admin preview and publish workflow
+ [32m✓[39m [2mserver/[22mreviewFilters[2m.test.ts[22m[2m (1)
+[22m [32m✓[39m [2mserver/[22mreviewTutorial[2m.test.ts[22m[2m (3)
+[22m [32m✓[39m [2mserver/[22mrichText[2m.test.ts[22m[2m (2)
+[22m [32m✓[39m [2mserver/[22msiteContent[2m.auth.test.ts[22m[2m (5)[22m[33m 1688[2mms
+[22m[39m [32m✓[39m [2mserver/[22mstoryArchive[2m.flow.test.ts[22m[2m (2)
+[22m [32m✓[39m [2mserver/[22museManagedPage[2m.integration.test.tsx[22m[2m (2)
+[22m[31m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1m[7m Failed Tests 2 [27m[22m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+[39m[31m[1m[7m FAIL [27m[22m[39m server/musicTracks.auth.test.ts[2m > [22mmusicTracks administration[2m > [22mkeeps published backend songs optional and preserves the verified seven-song fallback
+[31m[1mAssertionError[22m: expected 'import PublicPageLayout from "@/compo…' to contain 'trpc.musicTracks.publicList.useQuery()'
+[39m- Expected
++ Received
+- trpc.musicTracks.publicList.useQuery()
++ import PublicPageLayout from "@/components/SiteLayout";
++ import { PageUnavailable, PublicPageHero } from "@/components/PublicPage";
++ import { ministryAreas } from "@/lib/faceToLoveContent";
++ import { useI18n } from "@/lib/i18n";
++ import { useManagedPage } from "@/hooks/useManagedPage";
++
++ export default function WhatWeDo() {
++   const { lang: selectedLanguage } = useI18n();
++   const lang = selectedLanguage === "en" ? "en" : "zh";
++   const { isEnabled, section } = useManagedPage("what-we-do", lang);
++   const hero = section("hero", { title: lang === "zh" ? "讓敬拜成為生命對神的回應。" : "Making worship a life-giving response to God.", body: lang === "zh" ? "音樂、培訓、跨文化同行與聚集，都是我們在每個季節裡回應呼召的方式。" : "Music, formation, cross-cultural partnership, and gatherings are ways we respond to our calling in every season." });
++   return <PublicPageLayout>
++     {!isEnabled ? <PageUnavailable title={lang === "zh" ? "此頁面暫未開放" : "This page is temporarily unavailable"} body={lang === "zh" ? "此內容目前正在整理中，請稍後再回來看看。" : "This content is being prepared. Please return again soon."} backLabel={lang === "zh" ? "回到首頁" : "Back Home"} /> : <>
++       <PublicPageHero eyebrow="WHAT WE DO · 我們在做的事" title={hero.title} lead={hero.body} />
++       <section className="bw-page"><div className="container py-20"><div className="mb-12 max-w-2xl"><p className="bw-eyebrow">THE WORK WE ARE CALLED TO</p><h2 className="mt-4 text-3xl font-semibold sm:text-4xl">{lang === "zh" ? "在每個季節，忠心回應。" : "Faithfully responding in every season."}</h2><p className="mt-5 leading-8 text-foreground/72">{lang === "zh" ? "點選一項事工，回看神如何在每個地方、每個人與每個季節裡帶領我們同行。" : "Choose a ministry to trace how God has led us through places, people, and seasons."}</p></div><div cl
+assName="grid gap-px border border-border bg-border md:grid-cols-2 lg:grid-cols-4">{ministryAreas.map((area) => { const content = section(area.key, { title: area.title[lang], body: area.body[lang] }); return <a key={area.key} href={area.href} className="group overflow-hidden bg-background transition-colors hover:bg-muted"><img src={area.imageUrl} alt={area.imageAlt[lang]} className="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-[1.03]" style={{ objectPosition: area.i
+magePosition }} /><div className="p-7"><p className="text-xs font-bold tracking-[.18em] text-foreground/50">•</p><h3 className="mt-7 text-xl font-semibold">{content.title}</h3><p className="mt-4 text-sm leading-7 text-foreground/70">{content.body}</p><p className="mt-7 text-xs font-semibold tracking-[.12em] text-foreground/65">{lang === "zh" ? "查看大事記 ↗" : "VIEW TIMELINE ↗"}</p></div></a>; })}</div></div></section>
++     </>}
++   </PublicPageLayout>;
++ }
++
+[36m [2m❯[22m server/musicTracks.auth.test.ts:[2m39:22
+[22m[39m    [90m 37| [39m    [35mconst[39m content [33m=[39m [34mreadFileSync[39m([34mresolve[39m(root[33m,[39m [32m"client/src/lib/faceToL[39m…
+    [90m 38| [39m    [34mexpect[39m(resources)[33m.[39m[34mtoContain[39m([32m"trpc.musicTracks.publicList.useQuery([39m…
+    [90m 39| [39m    [34mexpect[39m(whatWeDo)[33m.[39m[34mtoContain[39m([32m"trpc.musicTracks.publicList.useQuery()[39m…
+    [90m   | [39m                     [31m^
+[39m    [90m 40| [39m    [34mexpect[39m(resources)[33m.[39m[34mtoContain[39m([32m"managedTracks.data?.length ?"[39m)[33m;
+[39m    [90m 41| [39m    [34mexpect[39m(content)[33m.[39m[34mtoContain[39m([32m'title: "I will praise Him"'[39m)[33m;
+[39m[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+[22m[39m[31m[1m[7m FAIL [27m[22m[39m server/publicAccessReadability.test.ts[2m > [22mFace to Love public access and readability[2m > [22mpreserves the sacred monochrome layers and motion-safe public presentation
+[31m[1mAssertionError[22m: expected 'import { useEffect, useMemo, useState…' to contain 'sacred-hero'
+[39m- Expected
++ Received
+- sacred-hero
++ import { useEffect, useMemo, useState } from "react";
++ import PublicPageLayout from "@/components/SiteLayout";
++ import { PageUnavailable, TextLink } from "@/components/PublicPage";
++ import { annualMusic, homeContent } from "@/lib/faceToLoveContent";
++ import { useManagedPage } from "@/hooks/useManagedPage";
++ import { useI18n } from "@/lib/i18n";
++
++ export default function Home() {
++   const { lang: selectedLanguage } = useI18n();
++   const lang = selectedLanguage === "en" ? "en" : "zh";
++   const { isEnabled, section, asset, data } = useManagedPage("home", lang);
++   const hero = section("hero", { title: homeContent.title[lang], body: homeContent.lead[lang] });
++   const mission = section("mission", { title: "Tell the Stories, and Be the Stories." });
++   const heroMedia = asset("hero-media", { title: lang === "zh" ? "以敬拜，與世界相遇" : "Meeting the world through worship", imageUrl: "/manus-storage/hero-worship_99754323.webp" });
++   return <PublicPageLayout>{!isEnabled ? <PageUnavailable title={lang === "zh" ? "此頁面暫未開放" : "This page is temporarily unavailable"} body={lang === "zh" ? "此內容目前正在整理中，請稍後再回來看看。" : "This content is being prepared. Please return again soon."} backLabel={lang === "zh" ? "回到首頁" : "Back Home"} /> : <>
++     <section className="home-photo-hero relative isolate overflow-hidden border-b border-border text-white"><img src={heroMedia.imageUrl} alt={lang === "zh" ? "Face to Love 敬拜現場" : "Face to Love worship gathering"} className="absolute inset-0 -z-20 h-full w-full object-cover" style={{ objectPosition: "center 40%" }} /><div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(0,0,0,.84)_0%,rgba(0,0,0,.62)_48%,rgba(0,0,0,.16)_100%)]" /><div className="container flex min-h-[620px] ite
+ms-end py-16 md:min-h-[700px] md:py-24"><div className="max-w-3xl pb-4"><p className="bw-eyebrow sacred-reveal text-white/72">{homeContent.eyebrow[lang]}</p><p className="sacred-reveal sacred-delay-1 mt-4 text-[.64rem] font-semibold tracking-[.16em] text-white/65">{mission.title}</p><h1 className="sacred-reveal sacred-delay-2 mt-6 text-5xl font-semibold leading-[1.08] tracking-[-.035em] sm:text-6xl lg:text-7xl">{hero.title}<span className="mt-5 block font-sans text-base font-semibold tracking-[.
+14em] sm:text-xl">FACE TO LOVE</span></h1><div className="sacred-reveal sacred-delay-3 mt-10 border-l border-white/45 pl-6"><p className="max-w-xl text-base leading-8 text-white/88">{hero.body}</p><p className="mt-7 font-serif-tc text-2xl leading-snug text-white">{homeContent.story[lang]}</p><div className="mt-8 flex flex-wrap gap-5"><a href="/who-we-are" className="inline-flex border-b border-white/75 pb-1 text-sm font-semibold text-white transition-opacity hover:opacity-65">{lang === "zh" ? "認
+識我們" : "Who We Are"} ↗</a><a href="/resources" className="inline-flex border-b border-white/75 pb-1 text-sm font-semibold text-white transition-opacity hover:opacity-65">{lang === "zh" ? "探索資源" : "Explore Resources"} ↗</a></div></div></div></div></section>
++     <section className="sacred-dark bw-page border-y border-border"><div className="container grid gap-10 py-20 lg:grid-cols-[.8fr_1.2fr]"><div className="sacred-reveal"><p className="bw-eyebrow text-current/65">FEATURED MUSIC</p><h2 className="mt-4 text-3xl font-semibold sm:text-4xl">{lang === "zh" ? "把愛的故事，唱進世界。" : "Singing stories of love into the world."}</h2></div><div className="sacred-reveal sacred-delay-2 divide-y divide-current/25 border-y border-current/25">{annualMusic.slice(0, 3).m
+ap((track, index) => <a key={track.title} href={track.url} target="_blank" rel="noreferrer" className="flex items-center justify-between gap-4 py-5 transition-opacity hover:opacity-60"><span><span className="mr-5 text-xs text-current/50">0{index + 1}</span>{track.title}</span><span className="hidden text-right text-xs text-current/55 sm:block">{track.type[lang]}</span></a>)}</div></div></section>
++   </>}</PublicPageLayout>;
++ }
++
+[36m [2m❯[22m server/publicAccessReadability.test.ts:[2m68:18
+[22m[39m    [90m 66| [39m    [34mexpect[39m(styles)[33m.[39m[34mtoContain[39m([32m".sacred-story { background: var(--backgr[39m…
+    [90m 67| [39m    [34mexpect[39m(styles)[33m.[39m[34mtoContain[39m([32m"@media (prefers-reduced-motion: reduce)"[39m…
+    [90m 68| [39m    [34mexpect[39m(home)[33m.[39m[34mtoContain[39m([32m"sacred-hero"[39m)[33m;
+[39m    [90m   | [39m                 [31m^
+[39m    [90m 69| [39m    [34mexpect[39m(home)[33m.[39m[34mtoContain[39m([32m"sacred-ministry-grid"[39m)[33m;
+[39m    [90m 70| [39m    [34mexpect[39m(home)[33m.[39m[34mtoContain[39m([32m"sacred-dark"[39m)[33m;
+[39m[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+[22m[39m[2m Test Files [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m14 passed[39m[22m[90m (16)
+[39m[2m      Tests [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m49 passed[39m[22m[90m (51)
+[39m[2m   Start at [22m 15:29:05
+[2m   Duration [22m 3.15s[2m (transform 470ms, setup 0ms, collect 5.28s, tests 1.87s, environment 834ms, prepare 1.39s)
+[22m[41m[30m ELIFECYCLE [39m[49m [31mTest failed. See above for more details.
+[32mubuntu@sandbox:~/face-to-love$ [0m
